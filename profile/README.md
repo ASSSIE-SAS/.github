@@ -12,6 +12,5 @@ Código abierto, sin cuentas y sin anuncios.
 ## Enlaces
 
 - Web: [asssie.co](https://www.asssie.co)
-- Fundador: [@STK1321](https://github.com/STK1321)
 
 <sub>Sibaté, Cundinamarca, Colombia.</sub>
